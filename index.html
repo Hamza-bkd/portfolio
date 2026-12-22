@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!-- Thème sombre uniquement, comme demandé -->
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:," />
+
+  <!-- SEO de base -->
+  <title>Hamza Boukioud — Diplômé en réseaux, systèmes et cybersécurité</title>
+  <meta name="description" content="Hamza Boukioud, diplômé en réseaux, systèmes et cybersécurité à Casablanca. Technicien informatique terrain, disponible immédiatement pour un poste junior IT au Maroc. Objectif : analyste SOC, puis ingénieur en sécurité." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Hamza Boukioud — Réseaux, systèmes et cybersécurité" />
+  <meta property="og:description" content="Diplômé en réseaux, systèmes et cybersécurité. Technicien informatique terrain à Casablanca, disponible immédiatement pour un poste junior IT." />
+  <meta property="og:image" content="assets/photo-hamza.jpg" />
+
+  <!-- Polices : Sora pour les titres, Inter pour le texte, JetBrains Mono pour les étiquettes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles du site : voir style.css -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#accueil">Hamza Boukioud<span>.</span></a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+      <nav class="nav-links" id="menu" aria-label="Navigation principale">
+        <a href="#apropos">À propos</a>
+        <a href="#experience">Expérience</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#formation">Formation</a>
+        <a class="nav-cta" href="#contact">Me contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="wrap">
+
+    <!-- ===== 1. Accueil ===== -->
+    <div class="hero" id="accueil">
+      <div class="hero-grid">
+        <div>
+          <p class="dispo"><span class="point" aria-hidden="true"></span>Disponible immédiatement — poste junior IT, partout au Maroc</p>
+          <h1>Hamza Boukioud</h1>
+          <p class="titre">Diplômé en réseaux, systèmes et cybersécurité</p>
+          <p class="accroche">
+            Technicien informatique sur le terrain à Casablanca, je dépanne au quotidien
+            réseaux, postes de travail, imprimantes et caméras. Mon cap :
+            <strong>un Master en cybersécurité, puis un poste d'analyste SOC</strong> —
+            et à terme, ingénieur en sécurité.
+          </p>
+          <div class="boutons">
+            <a class="btn btn-plein" href="#experience">Voir mon expérience</a>
+            <a class="btn btn-contour" href="#contact">Me contacter</a>
+          </div>
+          <p class="cv-note">Mon CV en PDF arrive bientôt — en attendant, je vous l'envoie volontiers par <a href="mailto:boukioudhamza05@gmail.com?subject=Demande%20de%20CV%20—%20Hamza%20Boukioud">e-mail</a>.</p>
+        </div>
+
+        <div class="carte-profil">
+          <div class="photo">
+            <img src="assets/photo-hamza.jpg" alt="Portrait de Hamza Boukioud" width="880" height="1100" />
+          </div>
+          <ul class="profil-facts">
+            <li><span class="cle">Base</span><span class="val">Casablanca, Maroc</span></li>
+            <li><span class="cle">Poste actuel</span><span class="val">Technicien informatique terrain</span></li>
+            <li><span class="cle">Diplôme</span><span class="val">Bachelor Réseaux, Systèmes et Cybersécurité (2026)</span></li>
+            <li><span class="cle">Langues</span><span class="val">Arabe (maternel) · Français (courant) · Anglais (notions)</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faits" aria-label="Profil en bref">
+        <div><p class="grand">Bachelor 2026</p><p class="petit">Réseaux, systèmes et cybersécurité — Omnia School</p></div>
+        <div><p class="grand">Terrain, au quotidien</p><p class="petit">Interventions réseau, PC, imprimantes, caméras</p></div>
+        <div><p class="grand">Double profil</p><p class="petit">Développement web full-stack, puis réseaux et sécurité</p></div>
+        <div><p class="grand">Objectif SOC</p><p class="petit">Master cybersécurité → analyste SOC → ingénieur sécurité</p></div>
+      </div>
+    </div>
+
+    <!-- ===== 2. À propos ===== -->
+    <section id="apropos" class="reveal">
+      <div class="section-tete">
+        <p class="section-num">01 — À propos</p>
+        <h2>Du développement web à la cybersécurité</h2>
+      </div>
+      <div class="apropos-grid">
+        <div class="apropos-texte">
+          <p>
+            J'ai commencé par le <strong>développement web full-stack</strong> (diplôme de Technicien
+            Spécialisé, ISTA Hay Hassani 1, 2025). Comprendre comment les applications sont construites
+            m'a donné envie de comprendre comment elles sont connectées — et comment les protéger.
+          </p>
+          <p>
+            J'ai donc poursuivi avec un <strong>Bachelor en réseaux, systèmes et cybersécurité</strong>,
+            obtenu en août 2026 à Omnia School of Business and Technology. Aujourd'hui, je travaille
+            comme <strong>technicien informatique sur le terrain</strong> : c'est là que la théorie
+            rencontre le réel, un sous-répartiteur, un poste ou une caméra à la fois.
+          </p>
+          <p>
+            Je cherche un <strong>poste junior en IT</strong>, disponible immédiatement, partout au Maroc.
+            Je suis quelqu'un de concret : je diagnostique, je répare, je documente — et je continue
+            d'apprendre chaque semaine.
+          </p>
+          <div class="interets">
+            <p class="libelle">Centres d'intérêt techniques</p>
+            <ul class="tags">
+              <li>Cybersécurité</li>
+              <li>Réseaux</li>
+              <li>Systèmes</li>
+              <li>Serveurs</li>
+              <li>Matériel et diagnostic</li>
+              <li>Imprimantes</li>
+              <li>Téléphonie IP</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="objectif">
+          <h3>Mon objectif, étape par étape</h3>
+          <ol>
+            <li><strong>Poste junior IT</strong>Consolider mes bases réseau et systèmes sur le terrain.</li>
+            <li><strong>Master en cybersécurité</strong>Approfondir la détection, l'analyse et la défense.</li>
+            <li><strong>Analyste SOC</strong>Surveiller, détecter et répondre aux incidents.</li>
+            <li><strong>Ingénieur en sécurité</strong>Le grand objectif : concevoir des systèmes sûrs.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Expérience ===== -->
+    <section id="experience" class="reveal">
+      <div class="section-tete">
+        <p class="section-num">02 — Expérience</p>
+        <h2>Ce que je fais sur le terrain, aujourd'hui</h2>
+        <p class="section-intro">
+          Pas seulement de la théorie : j'interviens chez les utilisateurs, je diagnostique
+          les pannes et je remets les équipements en service.
+        </p>
+      </div>
+
+      <div class="xp-carte">
+        <div class="xp-tete">
+          <h3>Technicien informatique terrain</h3>
+          <span class="xp-badge">Poste actuel</span>
+        </div>
+        <p class="xp-desc">
+          Interventions sur site pour l'installation, le diagnostic et la remise en service
+          des équipements informatiques et réseau.
+        </p>
+        <div class="interventions">
+          <div class="intervention">
+            <!-- Icône : nœuds réseau -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.4"/><circle cx="5" cy="19" r="2.4"/><circle cx="19" cy="19" r="2.4"/><path d="M12 7.4v4.1M12 11.5 6.2 16.8M12 11.5l5.8 5.3"/></svg>
+            <h4>Sous-répartiteurs réseau</h4>
+            <p>Interventions sur les sous-répartiteurs et la connectivité réseau.</p>
+          </div>
+          <div class="intervention">
+            <!-- Icône : imprimante -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3.5h10V8"/><rect x="3.5" y="8" width="17" height="8" rx="1.6"/><path d="M7 13.5h10v7H7z"/><circle cx="17.6" cy="11" r="0.6" fill="currentColor"/></svg>
+            <h4>Imprimantes</h4>
+            <p>Installation, configuration et dépannage des imprimantes.</p>
+          </div>
+          <div class="intervention">
+            <!-- Icône : poste de travail -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.6"/><path d="M9.5 20.5h5M12 16.5v4"/></svg>
+            <h4>PC de bureau</h4>
+            <p>Diagnostic matériel et logiciel, remise en service des postes.</p>
+          </div>
+          <div class="intervention">
+            <!-- Icône : caméra de surveillance -->
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5 15 5l1.8 5.2L4.8 13.7z"/><path d="M8 12.4v3.1a3 3 0 0 0 3 3h.5"/><circle cx="18.6" cy="12.4" r="1.7"/></svg>
+            <h4>Caméras</h4>
+            <p>Interventions sur les caméras et leur raccordement au réseau.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Compétences ===== -->
+    <section id="competences" class="reveal">
+      <div class="section-tete">
+        <p class="section-num">03 — Compétences</p>
+        <h2>Des bases solides, un apprentissage en cours</h2>
+        <p class="section-intro">
+          Sans barres de pourcentage : voici honnêtement ce que je sais faire seul,
+          et ce que je suis en train d'apprendre.
+        </p>
+      </div>
+
+      <div class="competences-grid">
+        <div class="bloc">
+          <h3>Bases maîtrisées</h3>
+          <p class="sous">Ce que je pratique et que je peux mettre en œuvre de façon autonome.</p>
+
+          <div class="groupe">
+            <p class="libelle">Réseaux</p>
+            <ul class="tags">
+              <li>Modèle OSI</li>
+              <li>TCP/IP</li>
+              <li>VLANs</li>
+              <li>Switching</li>
+              <li>Adressage IP</li>
+              <li>Labs Cisco Packet Tracer</li>
+            </ul>
+          </div>
+
+          <div class="groupe">
+            <p class="libelle">Systèmes</p>
+            <ul class="tags">
+              <li>Administration serveurs Linux</li>
+              <li>Windows Server</li>
+              <li>Active Directory</li>
+            </ul>
+          </div>
+
+          <div class="groupe">
+            <p class="libelle">Sécurité</p>
+            <ul class="tags">
+              <li>Kali Linux</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bloc">
+          <h3>En apprentissage</h3>
+          <p class="sous">Les sujets que je travaille actuellement, en vue du SOC.</p>
+          <ul class="tags">
+            <li class="apprentissage">SIEM</li>
+            <li class="apprentissage">pfSense</li>
+            <li class="apprentissage">OPNsense</li>
+            <li class="apprentissage">Wireshark</li>
+            <li class="apprentissage">Python</li>
+            <li class="apprentissage">Linux — approfondissement</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Projets & labs ===== -->
+    <section id="projets" class="reveal">
+      <div class="section-tete">
+        <p class="section-num">04 — Projets</p>
+        <h2>Projets &amp; labs en préparation</h2>
+        <p class="section-intro">
+          Je n'ai pas encore publié de projet — je préfère le dire clairement plutôt
+          que d'en inventer. Voici les sujets que je travaille en ce moment en lab,
+          et qui deviendront mes premiers projets documentés sur GitHub.
+        </p>
+      </div>
+
+      <div class="labs">
+        <article class="lab">
+          <p class="etat">En apprentissage</p>
+          <h3>Détection et supervision avec un SIEM</h3>
+          <p>Comprendre comment les journaux d'événements sont collectés, corrélés et transformés en alertes exploitables par un analyste SOC.</p>
+          <p class="outils">SIEM · journaux · alertes</p>
+        </article>
+        <article class="lab">
+          <p class="etat">En apprentissage</p>
+          <h3>Pare-feu pfSense / OPNsense</h3>
+          <p>Configurer un pare-feu, définir des règles de filtrage et segmenter un réseau local pour le protéger.</p>
+          <p class="outils">pfSense · OPNsense · filtrage</p>
+        </article>
+        <article class="lab">
+          <p class="etat">En apprentissage</p>
+          <h3>Analyse de trafic et scripts Python</h3>
+          <p>Lire des captures réseau avec Wireshark et automatiser les petites tâches d'administration avec Python.</p>
+          <p class="outils">Wireshark · Python · Linux</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 6. Formation ===== -->
+    <section id="formation" class="reveal">
+      <div class="section-tete">
+        <p class="section-num">05 — Formation</p>
+        <h2>Mon parcours</h2>
+      </div>
+
+      <div class="chrono">
+        <div class="etape-formation">
+          <p class="annee">Août 2026</p>
+          <h3>Bachelor Réseaux, Systèmes et Cybersécurité</h3>
+          <p class="ecole">Omnia School of Business and Technology</p>
+          <p class="detail">Bases réseau (OSI, TCP/IP, VLANs, switching), administration Linux et Windows Server, Active Directory, et premiers pas en sécurité offensive avec Kali Linux.</p>
+        </div>
+        <div class="etape-formation">
+          <p class="annee">2025</p>
+          <h3>Diplôme de Technicien Spécialisé en Développement Web Full-Stack</h3>
+          <p class="ecole">ISTA Hay Hassani 1</p>
+          <p class="detail">Le socle qui m'a fait entrer dans l'informatique : comprendre comment les applications web sont conçues, de l'interface au serveur.</p>
+        </div>
+        <div class="etape-formation">
+          <p class="annee">2022</p>
+          <h3>Baccalauréat Sciences de la Vie et de la Terre (SVT)</h3>
+          <p class="ecole">Maroc</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. Contact ===== -->
+    <section id="contact" class="reveal">
+      <div class="section-tete">
+        <p class="section-num">06 — Contact</p>
+        <h2>Parlons de votre poste junior</h2>
+      </div>
+
+      <div class="contact-carte">
+        <p class="grand-texte">Disponible immédiatement, partout au Maroc. <span>Écrivez-moi, je réponds vite.</span></p>
+        <div class="liens-contact">
+          <a class="lien-contact" href="mailto:boukioudhamza05@gmail.com">
+            <span class="canal">E-mail</span>
+            <span class="valeur">boukioudhamza05@gmail.com</span>
+            <span class="fleche" aria-hidden="true">↗</span>
+          </a>
+          <a class="lien-contact" href="https://www.linkedin.com/in/boukioud-hamza-95a6a9414?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">
+            <span class="canal">LinkedIn</span>
+            <span class="valeur">linkedin.com/in/boukioud-hamza</span>
+            <span class="fleche" aria-hidden="true">↗</span>
+          </a>
+          <a class="lien-contact" href="https://github.com/Hamza-bkd" target="_blank" rel="noopener">
+            <span class="canal">GitHub</span>
+            <span class="valeur">github.com/Hamza-bkd</span>
+            <span class="fleche" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <button class="copier" id="copier-email" type="button">Copier mon adresse e-mail</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <p>© <span id="annee">2026</span> Hamza Boukioud — Casablanca, Maroc</p>
+      <p><a href="#accueil">Retour en haut ↑</a></p>
+    </div>
+  </footer>
+
+  <!-- Comportements du site : voir script.js -->
+  <script src="script.js"></script>
+</body>
+</html>
